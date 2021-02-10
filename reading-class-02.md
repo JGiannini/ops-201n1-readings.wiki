@@ -32,7 +32,8 @@
 * `sudo git checkout <name of branch>` - in order to actually work in a branch, we need to switch to it. This is the command we use to switch from one branch to another. We can also use it for checking out files and commits. 
 * `sudo git checkout -b <name of branch` - this is a super duper command that lets us both create AND switch to a branch at the same time! Woah! (-b stands for branch and checks the branch out to new after it's created).
 * `sudo git status` - Tells us all about the current branch we are in. Useful for finding out if the branch is up to date, if there is anything to push or pull, if there are files staged, and if there are any files created, modified, or deleted. 
-* `sudo git add` - adds a single file or use `sudo git add -A` to commit everything at once.
+* `sudo git add` - this command adds a single file or use `sudo git add -A` to commit everything at once. This adds our changes to stage, meaning they are not "published" yet, but are staged and ready for publishing. 
+* `sudo git reset` - This undoes what we did and unstages.
 * `sudo git commit -m "our commit message"` - Can't git without this one. This is how we save our changes to a branch we are in. It is like setting a checkpoint we can go back to later. This is only saved locally, fyi. 
 * `sudo git push <remote> <branch name>` - After we commit the changes we made, we have to actually send them to the remote server. This commands uploads our commits to the remote repo. This only uploads changes that are committed. 
 * `sudo git pull <remote>` - This is the command we use to get updates from the remote repo. It's actually a combo of `git fetch` and `git merge`. Pretty slick.
