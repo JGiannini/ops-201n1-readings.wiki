@@ -10,7 +10,8 @@
 * HTTPS is the recommended method - when we git clone, git fetch, git pull, or git push to a remote repository using HTTPS URLs on the command line, Git will ask for our GitHub username and password. Otherwise, using SSH method requires generating SSH keys on every computer used to push or pull from GitHub.  
 
 ## Next we create a repo
-* What's a repo? In order to put our project up on GitHub, we need to create a repository to hold it. 
+* What's a repo? In order to put our project up on GitHub, we need to create a repository to hold it.
+ 
 * Follow the specific steps to create a repo [here](https://docs.github.com/en/github/getting-started-with-github/create-a-repo)
 * [Here](https://docs.github.com/en/github/getting-started-with-github/create-a-repo) is how we create a repo.
 
@@ -39,3 +40,31 @@
 * `sudo git pull <remote>` - This is the command we use to get updates from the remote repo. It's actually a combo of `git fetch` and `git merge`. Pretty slick.
 * `sudo git merge` - When we are all done making changes, the last step is to merge the branch we were working on with the main parent branch.  
  
+***
+# Visual Studio Code
+## What is Visual Studio Code?
+* Visual Studio code is a light weight and powerful source code editor that runs on our desktop computer.
+## Cool, how do we get it?
+* Download it [here](https://code.visualstudio.com/) - grab the right version for our machine
+
+## Now what?
+* From the welcome screen we can create a new file.
+* Type some code to test, go to file > save > choose the right extension depending on the language used.
+
+## Tour
+* Recent folders shows up under recent on the home screen.
+* Bottom of the screen shows us helpful info like current line number, language used, errors and warnings.
+* Left side of the screen is known as the activity bar. Starting from the top, and moving down we have: file explorer where we can view our current files and folders, search to help us search across our files, source control where we can track changes, run view to run and debug our code, and the extensions view where we can manage and download extensions for almost anything. 
+* In the center we have the command palette: every single action we can do in VS Code maps to a command. View and edit them here.
+* For the best coding experience, we will want to install the extensions for the languages we want to use. We can find this option under Customize from the welcome screen. Extensions are free and can be quickly and easily installed. 
+* Check out the keyboard shortcuts by opening the command palette or click on the printable keyboard sheet under the help section on the welcome page.
+* We can also customize our color themes using the color themes option under Customize on the welcome screen. 
+
+## Git Integration
+* Visit [this resource](https://code.visualstudio.com/docs/introvideos/versioncontrol) for a walk-through on using Git version control in VS Code 
+* From within VS Code we can create a branch, change branches, view the differences between two files side by side and inline, stage and clean changes, commit to our local branch, and merge local branches!   
+* Source control extensions are also available for us to use. Check 'em out [here](https://code.visualstudio.com/docs/editor/versioncontrol).
+
+## Intro videos
+* Click [here](https://code.visualstudio.com/docs/getstarted/introvideos) to view all of the introductory videos and deep dive into certain areas like extensions, or intellisense. 
+
