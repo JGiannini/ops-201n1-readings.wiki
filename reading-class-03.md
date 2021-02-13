@@ -35,5 +35,6 @@
 * Good IT folks use critical thinking to do the following: formulate questions, gather information, and figure out what is relevant in order to solve the issue.
 * Nice trick: Ask yourself questions on any topic that isn't clear to you in order to help build critical thinking skills. Start by writing the question in a coherent sentence, which forces you to identify whatever isn't clear. Then after that investigate the answer to your question and you will end up learning the topic at a deeper level. This might create more questions, so write those down and answer them as well. 
 
+Source: https://www.pearsonitcertification.com/articles/article.aspx?p=2260779&seqNum=5
 
 
