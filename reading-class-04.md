@@ -32,4 +32,4 @@
 7. Document the process to resolve
 8. Profit  
 
-Resource: https://www.professormesser.com/free-a-plus-training/220-902/how-to-troubleshoot/
+Source: https://www.professormesser.com/free-a-plus-training/220-902/how-to-troubleshoot/
