@@ -11,7 +11,7 @@
 * After connection, it enables users or apps to request stuff from a file server and gain access to resources such as printer sharing, mail slots, and named pipes on the remote server. 
 * This allows a user to open, read, move, create, and update files on the remote server. 
 
-## Port
+## Ports
 * SMB uses TCP port 445
 * Older port is 139, used by SMB dialects that communicate via NetBIOS, a transport layer protocol designed for use with Windows over a network.
 
