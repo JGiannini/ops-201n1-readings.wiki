@@ -42,3 +42,5 @@
 * VPN - these encrypt and protect network traffic 
 * VLANS can isolate internal network traffic
 * MAC address filtering helps prevent unknown systems from accessing a network
+
+Reference: https://www.upguard.com/blog/smb-port
