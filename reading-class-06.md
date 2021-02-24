@@ -35,7 +35,7 @@
 
 ### Look Out For
 * Green check mark over the shield: all good
-* Yellow exclamation mark: see what's going on, but don't freak out
-* Red Cross symbol over the shield: better find out what's going on ASAP
+* Yellow !: see what's going on, but don't freak out
+* Red X symbol over the shield: better find out what's going on ASAP
 
 Resource: https://www.thewindowsclub.com/windows-defender-security-center
