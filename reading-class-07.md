@@ -48,7 +48,12 @@
 * Email to someone with a Microsoft Word attachment pretending to be a bill or an invoice
 * When opened, the victim is asked to enable macros before opening the document, which most people just ignore and never think about. But then! The macro is used to execute a PowerShell script that can download a malicious payload or steal credentials to spread itself across a network.   
 
+
+***
+
 Sources:
 Should You Learn PowerShell? - [https://techthoughts.info/ps1-should-you-learn-powershell/](https://techthoughts.info/ps1-should-you-learn-powershell/)
+
 Who Needs Malware? - [https://techthoughts.info/ps1-should-you-learn-powershell/](https://techthoughts.info/ps1-should-you-learn-powershell/)
+
 What is a PowerShell Attack? - [https://www.youtube.com/watch?v=fe5Mbszdu9M](https://www.youtube.com/watch?v=fe5Mbszdu9M)
