@@ -6,5 +6,6 @@ Welcome to Jamie's ops-201n1-readings wiki! The next greatest thing to Wikipedia
 4. [Troubleshooting Techniques](https://github.com/JGiannini/ops-201n1-readings/wiki/reading-class-04)
 5. [What is an SMB Port + Ports 445 and 139 Explained](https://github.com/JGiannini/ops-201n1-readings/wiki/reading-class-05)
 6. [Windows Defender Security Center](https://github.com/JGiannini/ops-201n1-readings/wiki/reading-class-06)
+7. [OS Upgrade and Remote Access](https://github.com/JGiannini/ops-201n1-readings/wiki/reading-class-07)
 
 
