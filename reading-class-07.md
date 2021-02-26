@@ -57,6 +57,7 @@ Who Needs Malware? - [https://techthoughts.info/ps1-should-you-learn-powershell/
 
 What is a PowerShell Attack? - [https://www.youtube.com/watch?v=fe5Mbszdu9M](https://www.youtube.com/watch?v=fe5Mbszdu9M)
 
+***
 **More Resources:**
 
 Microsoft Documentation: What is PowerShell? - [https://docs.microsoft.com/en-us/powershell/scripting/overview?view=powershell-7](https://docs.microsoft.com/en-us/powershell/scripting/overview?view=powershell-7)
