@@ -27,6 +27,7 @@
 * Parallel processing - handles several virtual disks all at one time inside a single VM, which improves overall performance. Faster = less time snapshots exist, which reduces the time it takes to merge a snapshot with a VM after backup is done. Also reduces the workload on storage resources!
 * Ignores empty blocks - automatically skips empty blocks, saving on storage capacity
 * Hardware-accelerated compression - sounds fancy, but it just means it uses a smarter compression algorithm that can reduce the workload on backup proxies and reduce server usage up to 10 times vs. other methods.
+* What's a backup proxy? It's a middle man between the backup server and other components of the backup infrastructure. While the backup server handles tasks, the proxy processes jobs and delivers backup traffic.
 
 Source: https://www.veeam.com/blog/how-to-get-started-with-veeam-backup-free-edition.html 
  
