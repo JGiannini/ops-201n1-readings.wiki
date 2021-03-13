@@ -2,17 +2,17 @@
 ## SSD Data Recovery Best Practices
 ### Solid State Drives Pros
 * SSD offers some benefits over hard disk drives (HDDs)
-* Biggest advantage is the use nonvolatile memory chips to improve performance and load speed.
+* Biggest advantage is SSD uses nonvolatile memory chips to improve performance and load speed.
 * There aren't any mechanical arms or parts that can break either, so there's less chance of damaging the drive or interrupting the data read/write process. 
-* SDs also consume less energy than HDDs and come in smaller sizes. Great for laptops and mobile devices!
+* SSDs also consume less energy than HDDs and come in smaller sizes. Great for laptops and mobile devices!
 
 ### Solid State Drives Cons
-* Their longevity isn't any better than an HDD. 
+* Keep in mind, SSDs are not foolproof. Their longevity isn't any better than an HDD. 
 * They're still just as susceptible to memory deterioration and physical faults. 
 * Flash memory wears out given enough time and the controller chips can experience electrical issues. 
 
 ### How tell if SSD is failing
-* Failures are hard to spot. Unlike their HDD counterparts, they are silent so you can't hear whirring, clicking, or humming noises when they are degrading. They pretty much just stop functioning out of the blue.
+* Failures are hard to spot off the bat. Unlike their HDD counterparts, SSDs are silent so you can't hear whirring, clicking, or humming noises when they are degrading. They pretty much just stop functioning without a lot of obvious warning.
 * There are some pro tip warning signs to keep an eye out for though:
 * Bad Blocks: storage segments that are corrupted or damaged and hinder data storage and retrieval. Symptoms include: Failure when saving, reading, or moving files around. Also, active applications might be slow or crash a lot. 
 
@@ -39,7 +39,7 @@
 * Darik's Boot and Nuke is a free tool that completely erases all the files on a hard drive including the operating system itself.
 * It has to run while the OS is not in use, so boot it from a burned disc or USB drive
 
-### High Level Steps
+### High level steps
 * Download DBAN ISO file and burn to a bootable device
 * Restart the system and boot into the DBAN disc or USB device
 * Follow the steps VERY CAREFULLY. A wrong keystroke can permanently erase everything.
