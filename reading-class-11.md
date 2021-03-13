@@ -1,7 +1,7 @@
 # Data Restoration, Startup Repair, and Secure Disposal
 ## SSD Data Recovery Best Practices
 ### Solid State Drives Pros
-* Lots of benefits over hard disk drives (HDDs)
+* SSD offers some benefits over hard disk drives (HDDs)
 * Biggest advantage is the use nonvolatile memory chips to improve performance and load speed.
 * There aren't any mechanical arms or parts that can break either, so there's less chance of damaging the drive or interrupting the data read/write process. 
 * SDs also consume less energy than HDDs and come in smaller sizes. Great for laptops and mobile devices!
