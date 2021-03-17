@@ -10,9 +10,11 @@
 * Wireless hotspots
 * VPN router
 * Firewall
-* DHCP/DNS server
+* DHCP/DNS server + DNS Blacklist
 * WAP
 * Port Forwarding / NAT
+* Transparent Squid Proxy Server
+* Multi Wan Router of Load Balancer
 
 ## Why use pfSense vs. a physical router?
 * pfSense is fast, stable, and free.
@@ -21,8 +23,10 @@
 
 ## Getting started
 * Ingredients: computer with at least two network cards installed or an embedded device like the [Soekris Net5501](http://www.soekris.com/products/net5501-1.html)
-* Support is available through forums, and IRC. Commercial support is available [here](https://portal.pfsense.org/index.php/support-subscription).
 
+## Additional Resources
+* Book: [pfSense: The Definitive Guide by co-founder Chris Buechler](https://dl.acm.org/doi/book/10.5555/1822868)
+* Support is available through forums, and IRC. Commercial support is available [here](https://portal.pfsense.org/index.php/support-subscription).
 
 
 
