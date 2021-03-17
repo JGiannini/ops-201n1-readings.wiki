@@ -11,5 +11,5 @@ Welcome to Jamie's ops-201n1-readings wiki! The next greatest thing to Wikipedia
 9. [So, You Want to Write an SOP?](https://github.com/JGiannini/ops-201n1-readings/wiki/reading-class-09)
 10. [Imaging, Backup, and Recovery](https://github.com/JGiannini/ops-201n1-readings/wiki/reading-class-10)
 11. [Data Restoration, Startup Repair, and Secure Disposal](https://github.com/JGiannini/ops-201n1-readings/wiki/reading-class-11)
-12. [Virtualizing a Router with pfSense]()
+12. [Virtualizing a Router with pfSense](https://github.com/JGiannini/ops-201n1-readings/wiki/reading-class-12)
 
