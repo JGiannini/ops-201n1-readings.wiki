@@ -1,4 +1,27 @@
 # Virtualizing a Router with pfSense
+## What is pfSense?
+* Free, customizable distro of FreeBSD that turns a computer into a router and firewall. Essentially a virtual router. 
+* pfSense is super flexible and can be adapted to many applications from home routers to firewalls for large corporations.
+* It's also easy to install and has a GUI.
+* Many pfSense features are also only ever found on expensive commercial routers.
+
+## What are some uses?
+* LAN/WAN
+* Wireless hotspots
+* VPN router
+* Firewall
+* DHCP/DNS server
+* WAP
+* Port Forwarding / NAT
+
+## Why use pfSense vs. a physical router?
+* pfSense is fast, stable, and free.
+* If stuck with a Comcast router, for example, this could be a possible replacement.
+* Embedded: we can install pfSense on several platforms. This is a solid choice if we are wanting to create a small, silent, low powered appliance to run a network. Note: if going with embedded be sure to download the embedded version of pfSense, it has some tweaks that can extend the life of the storage media.
+
+## Getting started
+* Ingredients: computer with at least two network cards installed or an embedded device like the [Soekris Net5501](http://www.soekris.com/products/net5501-1.html)
+* Support is available through forums, and IRC. Commercial support is available [here](https://portal.pfsense.org/index.php/support-subscription).
 
 
 
