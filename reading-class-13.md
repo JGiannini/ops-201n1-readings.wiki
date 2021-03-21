@@ -37,8 +37,9 @@
 
 ### Step 6: Keep it Clean
 * Always have real-time antivirus running and keep it up to date
+* Keep Windows Update turned on and let it download and install updates automatically
 * Try OpenDNS to help block dangerous sites
-* Can also run web browser in sandbox mode - Sandboxie
+* Can also run web browser in sandbox mode - check out Sandboxie
 
 ### Step 7: Double Check Accounts
 * After malware removal, double check banking, email, and social media accounts. Changes passwords for everything because the malware may have gotten your passwords.
