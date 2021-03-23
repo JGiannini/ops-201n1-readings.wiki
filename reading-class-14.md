@@ -21,5 +21,7 @@
 * Security - Instances are located in a Virtual Private Cloud (VPC), which is a logically isolated network you can control.
 * VPC gives you a lot of different tools you can use to control who can access instances 
 
-Sources:
+Resources:
 * https://www.joe0.com/2017/06/11/importance-of-virtualization-in-the-amazon-ec2-cloud/
+* https://www.aws.training/Details/eLearning?id=29700
+* https://www.dummies.com/wp-content/uploads/Privileged-Access-Cloud-Security-For-Dummies-Thycotic-Special-Edition.pdf
