@@ -14,4 +14,5 @@ Welcome to Jamie's ops-201n1-readings wiki! The next greatest thing to Wikipedia
 12. [Virtualizing a Router with pfSense](https://github.com/JGiannini/ops-201n1-readings/wiki/reading-class-12)
 13. [Malware Remediation Tools and Techniques](https://github.com/JGiannini/ops-201n1-readings/wiki/reading-class-13)
 14. [Cloud Virtualization with AWS](https://github.com/JGiannini/ops-201n1-readings/wiki/reading-class-14)
+15. [201 Ops Challenge README](https://github.com/JGiannini/ops-201n1-readings/wiki/201-Ops-Challenge-Repo-README)
 
